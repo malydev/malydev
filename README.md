@@ -13,8 +13,7 @@
 - 💻 Passionate about **mobile & app development**  
 - 🐧 **Linux** enthusiast  
 - 🛠️ Always learning and building side projects  
-- 👨‍💻 You can call me **Micky**  
-- 💬 Favorite tools: Nestjs, TypeScript, Prisma...
+- 👨‍💻 You can call me **malyc**  
 
 ---
 
@@ -51,10 +50,3 @@
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 📫 Connect
-
-- 🐦 Twitter/X: [@malydev](https://x.com/maly_dev) *(if active)*
-- 🌐 Website: [malydev](https://maly.pages.dev/) *(if active)*
