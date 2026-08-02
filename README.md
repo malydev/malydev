@@ -44,6 +44,11 @@ I'm always exploring better ways to build, simplify, and improve—not just addi
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
+**Automation**
+
+![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Shell Script](https://img.shields.io/badge/-Shell%20Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+
 **Tools**
 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
